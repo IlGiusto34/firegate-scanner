@@ -1,4 +1,10 @@
 {
+  "FIGHT": {
+    "price": 0.01769,
+    "product_id": "FIGHT-USD",
+    "score": 13.35,
+    "time": "2026-11-30T12:25:52.563359+00:00"
+  },
   "HYPE": {
     "price": 64.65,
     "product_id": "HYPE-USD",
