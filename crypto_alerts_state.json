@@ -1,4 +1,10 @@
 {
+  "BTC": {
+    "price": 46674.78,
+    "product_id": "BTC-USD",
+    "score": 10.55,
+    "time": "2026-12-06T13:17:50.944879+00:00"
+  },
   "FIGHT": {
     "price": 0.01769,
     "product_id": "FIGHT-USD",
@@ -10,5 +16,11 @@
     "product_id": "HYPE-USD",
     "score": 11.3,
     "time": "2026-11-27T02:38:32.638353+00:00"
+  },
+  "XRP": {
+    "price": 0.7817,
+    "product_id": "XRP-USD",
+    "score": 10.5,
+    "time": "2026-12-06T13:17:51.312124+00:00"
   }
 }
