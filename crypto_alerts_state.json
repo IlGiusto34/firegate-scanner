@@ -1,10 +1,4 @@
 {
-  "BTC": {
-    "price": 46674.78,
-    "product_id": "BTC-USD",
-    "score": 10.55,
-    "time": "2026-12-06T13:17:50.944879+00:00"
-  },
   "ETH": {
     "price": 1569.7,
     "product_id": "ETH-USD",
@@ -16,12 +10,6 @@
     "product_id": "SOL-USD",
     "score": 12.7,
     "time": "2026-12-20T13:16:14.420489+00:00"
-  },
-  "XRP": {
-    "price": 0.7817,
-    "product_id": "XRP-USD",
-    "score": 10.5,
-    "time": "2026-12-06T13:17:51.312124+00:00"
   },
   "ZEC": {
     "price": 679.11,
