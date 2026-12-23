@@ -1,12 +1,12 @@
 {
   "AAL": {
-    "analyst_count": 0,
-    "analyst_score": 0.0,
-    "market_cap": 8199903120.75,
-    "recommendation": "",
-    "target": null,
-    "target_upside": null,
-    "updated": "2026-12-18"
+    "analyst_count": 24,
+    "analyst_score": 2.25,
+    "market_cap": 8122840842.567144,
+    "recommendation": "buy",
+    "target": 15.5875,
+    "target_upside": 27.141109298531816,
+    "updated": "2026-12-23"
   },
   "AAPL": {
     "analyst_count": 0,
@@ -479,11 +479,11 @@
   "CRWV": {
     "analyst_count": 41,
     "analyst_score": 2.25,
-    "market_cap": 29147444529.214478,
+    "market_cap": 31346393942.017,
     "recommendation": "buy",
     "target": 105.68293,
-    "target_upside": 104.13932779602084,
-    "updated": "2026-12-22"
+    "target_upside": 89.94056434219986,
+    "updated": "2026-12-23"
   },
   "CTVA": {
     "analyst_count": 3,
@@ -762,7 +762,7 @@
     "recommendation": "",
     "target": null,
     "target_upside": null,
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "IDEF": {
     "analyst_count": 0,
@@ -812,11 +812,11 @@
   "INTC": {
     "analyst_count": 42,
     "analyst_score": 2.25,
-    "market_cap": 299044213981.6284,
+    "market_cap": 302848697566.9861,
     "recommendation": "buy",
     "target": 86.80952,
-    "target_upside": 54.30060433700676,
-    "updated": "2026-12-22"
+    "target_upside": 52.32412703983156,
+    "updated": "2026-12-23"
   },
   "INTW": {
     "analyst_count": 0,
@@ -866,11 +866,11 @@
   "IREN": {
     "analyst_count": 21,
     "analyst_score": 2.25,
-    "market_cap": 5155050870.655514,
+    "market_cap": 5272640539.864747,
     "recommendation": "buy",
     "target": 48.14571,
-    "target_upside": 296.42412515438457,
-    "updated": "2026-12-22"
+    "target_upside": 287.3347546259051,
+    "updated": "2026-12-23"
   },
   "ITUB": {
     "analyst_count": 8,
@@ -1100,11 +1100,11 @@
   "MP": {
     "analyst_count": 16,
     "analyst_score": 2.75,
-    "market_cap": 7279251658.644592,
+    "market_cap": 7968596344.205048,
     "recommendation": "strong_buy",
     "target": 62.9375,
-    "target_upside": 54.14523634582415,
-    "updated": "2026-12-22"
+    "target_upside": 40.59533117390819,
+    "updated": "2026-12-23"
   },
   "MRNA": {
     "analyst_count": 18,
@@ -1251,13 +1251,13 @@
     "updated": "2026-12-22"
   },
   "NUAI": {
-    "analyst_count": 2,
-    "analyst_score": 1.0,
-    "market_cap": 805929592.3996067,
-    "recommendation": "none",
-    "target": 11.0,
-    "target_upside": 45.502645502645514,
-    "updated": "2026-09-21"
+    "analyst_count": 4,
+    "analyst_score": 2.5,
+    "market_cap": 786486127.1823525,
+    "recommendation": "strong_buy",
+    "target": 11.25,
+    "target_upside": 100.89285714285717,
+    "updated": "2026-12-23"
   },
   "NVD": {
     "analyst_count": 0,
@@ -1271,11 +1271,11 @@
   "NVDA": {
     "analyst_count": 58,
     "analyst_score": 2.25,
-    "market_cap": 3236640014648.4375,
+    "market_cap": 3342599853515.625,
     "recommendation": "buy",
     "target": 231.21103,
-    "target_upside": 71.43886849812775,
-    "updated": "2026-12-22"
+    "target_upside": 66.00447300402068,
+    "updated": "2026-12-23"
   },
   "NVDL": {
     "analyst_count": 0,
@@ -1284,7 +1284,7 @@
     "recommendation": "",
     "target": null,
     "target_upside": null,
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "NVO": {
     "analyst_count": 12,
@@ -1793,11 +1793,11 @@
   "SNDK": {
     "analyst_count": 24,
     "analyst_score": 2.75,
-    "market_cap": 96971114136.13068,
+    "market_cap": 98413018492.91687,
     "recommendation": "strong_buy",
     "target": 220.44792,
-    "target_upside": 158.77206244864422,
-    "updated": "2026-12-22"
+    "target_upside": 155.0299861175382,
+    "updated": "2026-12-23"
   },
   "SNXX": {
     "analyst_count": 0,
@@ -1811,11 +1811,11 @@
   "SOFI": {
     "analyst_count": 22,
     "analyst_score": 2.25,
-    "market_cap": 16742141271.21316,
+    "market_cap": 17183537181.52351,
     "recommendation": "buy",
     "target": 20.37727,
-    "target_upside": 57.90213095699342,
-    "updated": "2026-12-22"
+    "target_upside": 53.848773121932815,
+    "updated": "2026-12-23"
   },
   "SOXL": {
     "analyst_count": 0,
@@ -1824,7 +1824,7 @@
     "recommendation": "",
     "target": null,
     "target_upside": null,
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "SOXS": {
     "analyst_count": 0,
@@ -1833,7 +1833,7 @@
     "recommendation": "",
     "target": null,
     "target_upside": null,
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "SOXX": {
     "analyst_count": 0,
@@ -1851,7 +1851,7 @@
     "recommendation": "",
     "target": null,
     "target_upside": null,
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "SPY": {
     "analyst_count": 0,
@@ -1878,7 +1878,7 @@
     "recommendation": "",
     "target": null,
     "target_upside": null,
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "SRZN": {
     "analyst_count": 5,
@@ -1932,7 +1932,7 @@
     "recommendation": "",
     "target": null,
     "target_upside": null,
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "TSLA": {
     "analyst_count": 0,
@@ -1991,11 +1991,11 @@
   "USAR": {
     "analyst_count": 7,
     "analyst_score": 2.25,
-    "market_cap": 2090532074.527936,
+    "market_cap": 2541666504.395528,
     "recommendation": "buy",
     "target": 20.34286,
-    "target_upside": 264.8943497757848,
-    "updated": "2026-12-22"
+    "target_upside": 200.26361623616236,
+    "updated": "2026-12-23"
   },
   "USHY": {
     "analyst_count": 0,
@@ -2005,6 +2005,15 @@
     "target": null,
     "target_upside": null,
     "updated": "2026-10-01"
+  },
+  "UUUU": {
+    "analyst_count": 4,
+    "analyst_score": 2.5,
+    "market_cap": 1831285181.167616,
+    "recommendation": "strong_buy",
+    "target": 17.375,
+    "target_upside": 151.26536514822848,
+    "updated": "2026-12-23"
   },
   "UVXY": {
     "analyst_count": 0,
@@ -2076,7 +2085,7 @@
     "recommendation": "",
     "target": null,
     "target_upside": null,
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "VXX": {
     "analyst_count": 0,
@@ -2153,11 +2162,11 @@
   "WULF": {
     "analyst_count": 25,
     "analyst_score": 2.75,
-    "market_cap": 4975094359.863062,
+    "market_cap": 5125550937.020717,
     "recommendation": "strong_buy",
     "target": 23.2,
-    "target_upside": 133.6354481369587,
-    "updated": "2026-12-22"
+    "target_upside": 126.78396871945256,
+    "updated": "2026-12-23"
   },
   "XLE": {
     "analyst_count": 0,
